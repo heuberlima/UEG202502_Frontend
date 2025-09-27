@@ -1,0 +1,38 @@
+<h2 class="text-center"> Lista de Automóveis</h2>
+<div class="container">
+
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Código</th>
+                <th>Nome</th>
+                <th>Modelo</th>
+                <th>Qtde</th>
+                <th>Data Fabricação</th>
+                <th>Preço Venda</th>
+                <th>Trio Elétrico</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let automovel of automoveis">
+                <td>{{ automovel.codigo }}</td>
+                <td>{{ automovel.nome }}</td>
+                <td>{{ automovel.modelo }}</td>
+                <td>{{ automovel.quantidade }}</td>
+                <td>{{ automovel.dataFabricacao | date: 'dd/MM/yyyy'}}</td>
+                <td>{{ automovel.precoVenda }}</td>
+                <td>{{ automovel.trioEletrico == true ? 'Sim' : 'Não' }}</td>
+                <td>
+                    <button class="btn btn-success" style="margin-left: 10px;">Consultar</button>
+                    <button class="btn btn-info" style="margin-left: 10px;">Alterar</button>
+                    <button class="btn btn-danger" style="margin-left: 10px;">Excluir</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br>
+    <button class="btn btn-info" style="margin-left: 10px;">Incluir Novo Automóvel</button>
+
+</div>
