@@ -24,15 +24,15 @@
                 <td>{{ automovel.precoVenda }}</td>
                 <td>{{ automovel.trioEletrico == true ? 'Sim' : 'Não' }}</td>
                 <td>
-                    <button class="btn btn-success" style="margin-left: 10px;">Consultar</button>
-                    <button class="btn btn-info" style="margin-left: 10px;">Alterar</button>
-                    <button class="btn btn-danger" style="margin-left: 10px;">Excluir</button>
+                    <button (click)="consultarAutomovel(automovel.codigo)" class="btn btn-success" style="margin-left: 10px;">Consultar</button>
+                    <button (click)="alterarAutomovel(automovel.codigo)" class="btn btn-info" style="margin-left: 10px;">Alterar</button>
+                    <button (click)="excluirAutomovel(automovel.codigo)" class="btn btn-danger" style="margin-left: 10px;">Excluir</button>
                 </td>
             </tr>
         </tbody>
     </table>
 
     <br>
-    <button class="btn btn-info" style="margin-left: 10px;">Incluir Novo Automóvel</button>
+    <button (click)="inserirAutomovel()" class="btn btn-info" style="margin-left: 10px;">Incluir Novo Automóvel</button>
 
 </div>

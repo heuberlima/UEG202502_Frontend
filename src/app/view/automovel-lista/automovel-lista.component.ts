@@ -25,4 +25,26 @@ export class AutomovelListaComponent implements OnInit {
     });
   }
 
+  alterarAutomovel(codigo: number){
+    this.router.navigate(['automovel-altera', codigo]);
+  }
+
+  inserirAutomovel(){
+    this.router.navigate(['automovel-insere']);
+  }
+
+  consultarAutomovel(codigo: number){
+    this.router.navigate(['automovel-consulta', codigo]);
+  }
+
+  excluirAutomovel(codigo: number){
+    if(confirm("Deseja realmente excluir o automóvel?")){
+      this.autoService.excluirAutomovel(codigo).subscribe(data =>{
+        console.log(data);
+        this.listarAutomoveis();
+      });
+    }
+  }
+
+
 }

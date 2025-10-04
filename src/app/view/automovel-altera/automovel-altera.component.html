@@ -1,0 +1,69 @@
+<div class="container">
+    <br>
+    <h3>Alterar Automóvel</h3>
+    <br>
+    <form (ngSubmit)="onSubmit()">
+
+
+        <div class="form-group row">
+            <div class="col-4">
+                <label for="codigo">Código</label>
+                <input type="text" class="form-control" id="codigo" name="codigo" [(ngModel)]="automovel.codigo" disabled>
+            </div>
+        </div>
+
+        <div class="form-group row">
+            <div class="col-4">
+                <label for="nome">Nome</label>
+                <input type="text" class="form-control" id="nome" name="nome" [(ngModel)]="automovel.nome">
+            </div>
+        </div>
+
+        <div class="form-group row">
+            <div class="col-4">
+                <label>Modelo</label>
+                <input type="text" class="form-control" id="modelo" name="modelo" [(ngModel)]="automovel.modelo">
+            </div>
+        </div>
+
+        <div class="form-group row">
+            <div class="col-4">
+                <label>Quantidade</label>
+                <input type="number" class="form-control" id="quantidade" name="quantidade"
+                    [(ngModel)]="automovel.quantidade">
+            </div>
+        </div>
+
+        <div class="form-group row">
+            <div class="col-4">
+                <label>Data Fabricação</label>
+                <input type="date" class="form-control" id="datafabricacao" name="datafabricacao"
+                    [(ngModel)]="automovel.dataFabricacao">
+            </div>
+        </div>
+
+        <div class="form-group row">
+            <div class="col-4">
+                <label>Preço Venda</label>
+                <input type="number" format="currency" precision="2" class="form-control" id="precovenda"
+                    name="precovenda" [(ngModel)]="automovel.precoVenda">
+            </div>
+        </div>
+        <br>
+        <div>
+            <div class="form-check">
+                <label class="form-check-label">Trio Elétrico</label>
+                <input type="checkbox" class="form-check-input" id="trioeletrico" name="trioeletrico"
+                    [(ngModel)]="automovel.trioEletrico">
+            </div>
+        </div>
+
+        <br>
+        <div class="form-group row">
+            <div class="col-4">
+                <button class="btn btn-info" type="submit">Salvar</button>
+                <button (click)="retornar()" class="btn btn-success" style="margin-left: 10px"> Voltar</button>
+            </div>
+        </div>
+    </form>
+</div>

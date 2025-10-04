@@ -9,12 +9,18 @@ import { FormsModule } from '@angular/forms';
 
 import { AutomovelListaComponent } from './view/automovel-lista/automovel-lista.component';
 import { InicioComponent } from './view/inicio/inicio.component';
+import { AutomovelAlteraComponent } from './view/automovel-altera/automovel-altera.component';
+import { AutomovelConsultaComponent } from './view/automovel-consulta/automovel-consulta.component';
+import { AutomovelInsereComponent } from './view/automovel-insere/automovel-insere.component';
 
 @NgModule({
   declarations: [
     AppComponent,
     AutomovelListaComponent,
-    InicioComponent
+    InicioComponent,
+    AutomovelAlteraComponent,
+    AutomovelConsultaComponent,
+    AutomovelInsereComponent
   ],
   imports: [
     BrowserModule,

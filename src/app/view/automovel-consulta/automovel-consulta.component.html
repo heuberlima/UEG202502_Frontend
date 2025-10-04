@@ -1,0 +1,18 @@
+<div class="container">
+
+    <h3> Detalhes do Automóvel</h3>
+    <br>
+
+    <div><label> <b>Código: </b></label> {{ automovel.codigo }}</div>
+    <div><label> <b>Nome: </b></label> {{ automovel.nome }}</div>
+    <div><label> <b>Modelo: </b></label> {{ automovel.modelo }}</div>
+    <div><label> <b>Quantidade: </b></label> {{ automovel.quantidade }}</div>
+    <div><label> <b>Data de Fabricação: </b></label> {{ automovel.dataFabricacao | date: 'dd/MM/yyyy'}}</div>
+    <div><label> <b>Preço de Venda: </b></label> {{ automovel.precoVenda }}</div>
+    <div><label> <b>Possui trio elétrico: </b></label> {{ true == automovel.trioEletrico ? 'Sim' : 'Não'}}</div>
+
+    <br>
+    <br>
+
+    <div> <button (click)="retornar()" class="btn btn-success" style="margin-left: 10px"> Voltar </button></div>
+</div>
