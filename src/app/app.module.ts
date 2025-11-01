@@ -12,21 +12,31 @@ import { InicioComponent } from './view/inicio/inicio.component';
 import { AutomovelAlteraComponent } from './view/automovel-altera/automovel-altera.component';
 import { AutomovelConsultaComponent } from './view/automovel-consulta/automovel-consulta.component';
 import { AutomovelInsereComponent } from './view/automovel-insere/automovel-insere.component';
+import { MarcaListaComponent } from './view/marca-lista/marca-lista.component';
+import { MarcaAlteraComponent } from './view/marca-altera/marca-altera.component';
+import { MarcaConsultaComponent } from './view/marca-consulta/marca-consulta.component';
+import { MarcaInsereComponent } from './view/marca-insere/marca-insere.component';
+
 
 @NgModule({
   declarations: [
     AppComponent,
-    AutomovelListaComponent,
     InicioComponent,
+    AutomovelListaComponent,
     AutomovelAlteraComponent,
     AutomovelConsultaComponent,
-    AutomovelInsereComponent
+    AutomovelInsereComponent,
+    MarcaListaComponent,
+    MarcaAlteraComponent,
+    MarcaConsultaComponent,
+    MarcaInsereComponent
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,
     HttpClientModule,
     FormsModule
+
   ],
   providers: [],
   bootstrap: [AppComponent]
