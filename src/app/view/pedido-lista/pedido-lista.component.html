@@ -1,0 +1,26 @@
+<div class="container mt-5">
+  <h2>Pedidos</h2>
+
+  <div *ngIf="pedidos.length === 0" class="alert alert-info">
+    Nenhum pedido cadastrado.
+  </div>
+
+  <div *ngIf="pedidos.length > 0" class="table-responsive">
+    <table class="table table-striped table-hover">
+      <thead class="table-dark">
+        <tr>
+          <th>Código</th>
+          <th>Data</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let pedido of pedidos" (click)="editarPedido(pedido)" style="cursor: pointer;">
+          <td>{{ pedido.codigo }}</td>
+          <td>{{ pedido.dataPedido }}</td>
+          <td>{{ pedido.totalPedido | currency:'BRL' }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

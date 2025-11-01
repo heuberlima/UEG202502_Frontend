@@ -11,6 +11,8 @@ import { MarcaListaComponent } from './view/marca-lista/marca-lista.component';
 import { MarcaInsereComponent } from './view/marca-insere/marca-insere.component';
 import { MarcaAlteraComponent } from './view/marca-altera/marca-altera.component';
 import { MarcaConsultaComponent } from './view/marca-consulta/marca-consulta.component';
+import { PedidoFormComponent } from './view/pedido-form/pedido-form.component';
+import { PedidoListaComponent } from './view/pedido-lista/pedido-lista.component';
 
 const routes: Routes = [
 
@@ -23,6 +25,9 @@ const routes: Routes = [
   {path: 'marca-altera/:codigo', component: MarcaAlteraComponent},
   {path: 'marca-insere', component: MarcaInsereComponent},
   {path: 'marca-consulta/:codigo', component: MarcaConsultaComponent},
+  {path: 'pedido-form', component: PedidoFormComponent},
+  { path: 'pedido-form/:id', component: PedidoFormComponent } ,       // editar pedido
+  {path: 'pedido-lista', component: PedidoListaComponent},
   {path: 'inicio', component: InicioComponent}
 ];
 

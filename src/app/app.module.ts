@@ -16,6 +16,8 @@ import { MarcaListaComponent } from './view/marca-lista/marca-lista.component';
 import { MarcaAlteraComponent } from './view/marca-altera/marca-altera.component';
 import { MarcaConsultaComponent } from './view/marca-consulta/marca-consulta.component';
 import { MarcaInsereComponent } from './view/marca-insere/marca-insere.component';
+import { PedidoFormComponent } from './view/pedido-form/pedido-form.component';
+import { PedidoListaComponent } from './view/pedido-lista/pedido-lista.component';
 
 
 @NgModule({
@@ -29,7 +31,9 @@ import { MarcaInsereComponent } from './view/marca-insere/marca-insere.component
     MarcaListaComponent,
     MarcaAlteraComponent,
     MarcaConsultaComponent,
-    MarcaInsereComponent
+    MarcaInsereComponent,
+    PedidoFormComponent,
+    PedidoListaComponent
   ],
   imports: [
     BrowserModule,

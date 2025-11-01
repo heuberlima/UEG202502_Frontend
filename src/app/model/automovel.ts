@@ -1,3 +1,5 @@
+import { Marca } from "./marca";
+
 export class Automovel {
 
     codigo!: number;
@@ -8,6 +10,8 @@ export class Automovel {
     dataFabricacao!: Date;
     precoVenda!: number;
     trioEletrico!: boolean;
+
+    marca!: Marca;
 
 
 }
