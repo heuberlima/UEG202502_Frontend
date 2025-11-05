@@ -17,7 +17,7 @@
       <label>Automóvel:</label>
       <select #autoSelect class="form-select">
         <option *ngFor="let a of automoveis" [value]="a.codigo">
-          {{ a.modelo }} - {{ a.marca }} (R$ {{ a.precoVenda | number:'1.2-2' }})
+          {{ a.modelo }} - {{ a.marca.nome }} - (R$ {{ a.precoVenda | number:'1.2-2' }})
         </option>
       </select>
     </div>
@@ -48,7 +48,7 @@
       <tbody>
         <tr *ngFor="let item of pedido.itens; let i = index">
           <td>{{ item.automovel.modelo }}</td>
-          <td>{{ item.automovel.marca }}</td>
+          <td>{{ item.automovel.marca.nome }}</td>
           <td>{{ item.automovel.precoVenda | currency:'BRL' }}</td>
           <td>{{ item.quantidade }}</td>
           <td>{{ item.automovel.precoVenda * item.quantidade | currency:'BRL' }}</td>
@@ -65,8 +65,17 @@
     <h4>Total: {{ pedido.totalPedido | currency:'BRL' }}</h4>
   </div>
 
-  <!-- Botão salvar pedido -->
-  <button class="btn btn-success btn-lg" (click)="salvarPedido()" [disabled]="pedido.itens.length === 0">
-    Salvar Pedido
-  </button>
+  
+
+    <div class="form-group row">
+            <div class="col-4">
+            <!-- Botão salvar pedido -->
+            <button class="btn btn-success btn-lg" (click)="salvarPedido()" [disabled]="pedido.itens.length === 0">
+                Salvar Pedido
+            </button>
+                <button (click)="retornar()" class="btn btn-info btn-lg" style="margin-left: 10px"> Voltar</button>
+            </div>
+    </div>
+
+
 </div>

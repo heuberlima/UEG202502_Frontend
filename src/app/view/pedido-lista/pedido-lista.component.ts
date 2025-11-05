@@ -33,4 +33,27 @@ export class PedidoListaComponent implements OnInit {
     // Navega para o formulário passando o ID do pedido
     this.router.navigate(['/pedido-form', pedido.codigo]);
   }
+
+   inserirPedido(){
+    this.router.navigate(['pedido-form']);
+  }
+
+   excluirPedido(pedido: Pedido, event: MouseEvent): void {
+    event.stopPropagation(); // impede que o clique edite também
+
+    if (confirm(`Deseja realmente excluir o pedido de código ${pedido.codigo}?`)) {
+      this.pedidoService.excluir(pedido.codigo).subscribe({
+        next: () => {
+          alert('Pedido excluído com sucesso!');
+          this.carregarPedidos(); // atualiza a listagem
+        },
+        error: (err) => {
+          console.error('Erro ao excluir pedido', err);
+          alert('Erro ao excluir o pedido.');
+        }
+      });
+    }
+  }
+
+
 }

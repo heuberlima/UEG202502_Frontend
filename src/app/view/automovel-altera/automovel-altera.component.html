@@ -25,7 +25,14 @@
                 <input type="text" class="form-control" id="modelo" name="modelo" [(ngModel)]="automovel.modelo">
             </div>
         </div>
-
+         <div class="form-group row">
+            <div class="col-4">
+                <label>Marca</label>
+                <select class="form-control" id="marca" name="marca" [(ngModel)]="automovel.marca.codigo" >
+                    <option *ngFor="let marca of marcas" [ngValue]="marca.codigo">{{ marca.nome }}</option>
+                </select>
+            </div>
+        </div>
         <div class="form-group row">
             <div class="col-4">
                 <label>Quantidade</label>
@@ -57,7 +64,7 @@
                     [(ngModel)]="automovel.trioEletrico">
             </div>
         </div>
-
+    
         <br>
         <div class="form-group row">
             <div class="col-4">

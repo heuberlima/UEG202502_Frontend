@@ -10,6 +10,7 @@
     <div><label> <b>Data de Fabricação: </b></label> {{ automovel.dataFabricacao | date: 'dd/MM/yyyy'}}</div>
     <div><label> <b>Preço de Venda: </b></label> {{ automovel.precoVenda }}</div>
     <div><label> <b>Possui trio elétrico: </b></label> {{ true == automovel.trioEletrico ? 'Sim' : 'Não'}}</div>
+    <div><label> <b> Marca: </b> </label> {{ automovel.marca.nome }}</div>
 
     <br>
     <br>

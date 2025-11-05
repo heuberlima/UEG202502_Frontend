@@ -3,6 +3,10 @@
 
   <div *ngIf="pedidos.length === 0" class="alert alert-info">
     Nenhum pedido cadastrado.
+    <br><br>
+    <button (click)="inserirPedido()" class="btn btn-info" style="margin-left: 10px;">
+      Incluir Novo Pedido
+    </button>
   </div>
 
   <div *ngIf="pedidos.length > 0" class="table-responsive">
@@ -12,15 +16,31 @@
           <th>Código</th>
           <th>Data</th>
           <th>Total</th>
+          <th class="text-center">Ações</th>
         </tr>
       </thead>
       <tbody>
-        <tr *ngFor="let pedido of pedidos" (click)="editarPedido(pedido)" style="cursor: pointer;">
-          <td>{{ pedido.codigo }}</td>
-          <td>{{ pedido.dataPedido }}</td>
-          <td>{{ pedido.totalPedido | currency:'BRL' }}</td>
+        <tr *ngFor="let pedido of pedidos">
+          <td (click)="editarPedido(pedido)" style="cursor: pointer;">{{ pedido.codigo }}</td>
+          <td (click)="editarPedido(pedido)" style="cursor: pointer;">{{ pedido.dataPedido }}</td>
+          <td (click)="editarPedido(pedido)" style="cursor: pointer;">
+            {{ pedido.totalPedido | currency:'BRL' }}
+          </td>
+          <td class="text-center">
+            <button
+              (click)="excluirPedido(pedido, $event)"
+              class="btn btn-danger btn-sm">
+              Excluir
+            </button>
+          </td>
         </tr>
       </tbody>
     </table>
+
+    <br><br>
+    <button (click)="inserirPedido()" class="btn btn-info" style="margin-left: 10px;">
+      Incluir Novo Pedido
+    </button>
   </div>
 </div>
+

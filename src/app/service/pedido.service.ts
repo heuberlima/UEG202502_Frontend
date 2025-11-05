@@ -27,4 +27,8 @@ export class PedidoService {
     return this.http.put(`${this.apiUrl}/${id}`, pedido);
   }
 
+  excluir(id: number) {
+  return this.http.delete(`${this.apiUrl}/${id}`);
+  }
+
 }
